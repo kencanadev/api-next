@@ -1,0 +1,6 @@
+STEP INSTALL DAN KONFIGURASI API DENGAN EXPRESS JS (NODE JS)
+1. NPM INIT
+2. NPM INSTALL EXPRESS NODEMON 
+3. CREATE SERVER EXPRESS JS, INDEX.JS
+4. Connection dengan MYSQl install package MYSQL2
+5. Install Environment Variabel package dotenv

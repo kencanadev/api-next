@@ -1,0 +1,10 @@
+node_modules/
+.env
+src/middleware/logs/
+src/middleware/HariLibur/
+src/middleware/encryptedAksesToken.json
+/.idea/
+.DS_Store
+upload/
+.blackboxrules
+error.log

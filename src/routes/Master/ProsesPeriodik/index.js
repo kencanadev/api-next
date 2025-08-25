@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const KalkulasiBiayaPersediaanRoutes = require('./KalkulasiBiayaPersediaan');
+const TutupBukuAkhirPeriodeRoutes = require('./TutupBukuAkhirPeriode');
+const PerubahanPeriodeAkuntansiRoutes = require('./PerubahanPeriodeAkuntansi');
+const TutupTahunRoutes = require('./TutupTahun');
+router.use('/kalkulasi_biaya_persediaan', KalkulasiBiayaPersediaanRoutes);
+router.use('/tutup_buku_akhir_periode', TutupBukuAkhirPeriodeRoutes);
+router.use('/perubahan_periode_akuntansi', PerubahanPeriodeAkuntansiRoutes);
+router.use('/tutup_tahun', TutupTahunRoutes);
+module.exports = router;
